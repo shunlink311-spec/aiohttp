@@ -13,7 +13,7 @@ Async http client/server framework
    :target: https://github.com/aio-libs/aiohttp/actions?query=workflow%3ACI
    :alt: GitHub Actions status for master branch
 
-.. image:: https://codecov.io/gh/aio-libs/aiohttp/branch/master/graph/badge.svg
+.. image::  https://codecov.io/gh/aio-libs/aiohttp/branch/master/graph/badge.svg
    :target: https://codecov.io/gh/aio-libs/aiohttp
    :alt: codecov.io status for master branch
 
